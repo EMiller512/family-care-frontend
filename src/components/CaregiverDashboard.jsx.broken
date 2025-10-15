@@ -1,0 +1,464 @@
+import { useState, useEffect } from 'react'
+import { Button } from '@/components/ui/button'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { Badge } from '@/components/ui/badge'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
+import { Switch } from '@/components/ui/switch'
+import { Label } from '@/components/ui/label'
+import { formatDate } from '../lib/appleWatchDataService'
+import { 
+  Heart, 
+  Activity, 
+  Moon, 
+  AlertTriangle, 
+  CheckCircle, 
+  Settings, 
+  LogOut,
+  Smile,
+  Frown,
+  Meh,
+  TrendingUp,
+  TrendingDown,
+  Minus
+} from 'lucide-react'
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from 'recharts'
+import { getCombinedHealthData, getLatestHealthData, checkHealthAlerts } from '../lib/appleWatchDataService'
+import API_BASE_URL from '../config/api'
+
+import AlertsPanel from './AlertsPanel'
+import AlertSettings from './AlertSettings'
+import CaregiverReminders from './CaregiverReminders'
+
+const CaregiverDashboard = ({ user, onBack, onViewSwitch, simulationMode, onToggleSimulation }) => {
+  const [healthData, setHealthData] = useState([])
+  const [alerts, setAlerts] = useState([])
+  const [overallStatus, setOverallStatus] = useState('good')
+  const [selectedMetric, setSelectedMetric] = useState('heart_rate')
+
+  const [lastUpdated, setLastUpdated] = useState(null)
+
+  useEffect(() => {
+    const fetchData = async () => {
+      try {
+        const result = await getCombinedHealthData(simulationMode)
+        if (result.success) {
+          setHealthData(result.data)
+        }
+        
+        // Fetch alerts from API
+        const alertsResponse = await fetch(`${API_BASE_URL}/api/alerts?user_id=2`)
+        const alertsData = await alertsResponse.json()
+        
+        // Map backend alert types to frontend format
+        const mappedAlerts = (alertsData.alerts || []).map(alert => ({
+          ...alert,
+          severity: alert.type === 'alert' ? 'urgent' : alert.type,
+          category: alert.metric
+        }))
+        
+        setAlerts(mappedAlerts)
+        
+        // Update timestamp to most recent alert or current time
+        if (mappedAlerts.length > 0) {
+          const mostRecentAlert = mappedAlerts[0] // Alerts are sorted by created_at desc
+          setLastUpdated(mostRecentAlert.created_at || new Date().toISOString())
+        } else {
+          setLastUpdated(new Date().toISOString())
+        }
+        
+        // Determine overall status based on alerts
+        const urgentAlerts = mappedAlerts.filter(alert => alert.severity === 'urgent' || alert.type === 'alert')
+        const warningAlerts = mappedAlerts.filter(alert => alert.severity === 'warning' || alert.type === 'warning')
+        
+        if (urgentAlerts.length > 0) {
+          setOverallStatus('urgent')
+        } else if (warningAlerts.length > 0) {
+          setOverallStatus('warning')
+        } else {
+          setOverallStatus('good')
+        }
+      } catch (error) {
+        console.error('Error fetching health data:', error)
+      }
+    }
+    
+    fetchData()
+    
+    // Refresh data every 5 minutes
+    const interval = setInterval(fetchData, 5 * 60 * 1000)
+    
+    return () => clearInterval(interval)
+  }, [simulationMode])
+
+  const getStatusIcon = (status) => {
+    switch (status) {
+      case 'good':
+        return <CheckCircle className="h-12 w-12 text-green-500 fill-green-100" />
+      case 'warning':
+        return <AlertCircle className="h-12 w-12 text-yellow-500 fill-yellow-100" />
+      case 'urgent':
+      case 'alert':
+        return <AlertTriangle className="h-12 w-12 text-red-500 fill-red-100" />
+      default:
+        return <CheckCircle className="h-12 w-12 text-green-500 fill-green-100" />
+    }
+  }
+
+  const getStatusMessage = (status) => {
+    const criticalCount = alerts.filter(a => a.severity === 'urgent' || a.type === 'alert').length
+    const warningCount = alerts.filter(a => a.severity === 'warning' || a.type === 'warning').length
+    
+    switch (status) {
+      case 'good':
+        return {
+          title: 'All Clear',
+          description: 'No health concerns detected. Everything is within normal ranges.'
+        }
+      case 'warning':
+        return {
+          title: 'Attention Needed',
+          description: `${warningCount} ${warningCount === 1 ? 'item needs' : 'items need'} your attention. Please review the alerts tab.`
+        }
+      case 'urgent':
+      case 'alert':
+        return {
+          title: 'Urgent Action Required',
+          description: `${criticalCount} urgent ${criticalCount === 1 ? 'alert' : 'alerts'} detected. Immediate attention recommended.`
+        }
+      default:
+        return {
+          title: 'All Clear',
+          description: 'No health concerns detected. Everything is within normal ranges.'
+        }
+    }
+  }
+
+  const getTrendIcon = (trend) => {
+    switch (trend) {
+      case 'up':
+        return <TrendingUp className="h-4 w-4 text-green-500" />
+      case 'down':
+        return <TrendingDown className="h-4 w-4 text-red-500" />
+      default:
+        return <Minus className="h-4 w-4 text-gray-500" />
+    }
+  }
+
+  const latestData = healthData.length > 0 ? healthData[healthData.length - 1] : null
+
+  return (
+    <div className="min-h-screen bg-gray-50">
+      {/* Header */}
+      <header className="bg-white shadow-sm border-b">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex justify-between items-center h-16">
+            <div className="flex items-center space-x-4">
+              <Heart className="h-8 w-8 text-blue-600" />
+              <div>
+                <h1 className="text-xl font-semibold text-gray-900">Family Care Monitor</h1>
+                <p className="text-sm text-gray-500">Welcome, {user.name}</p>
+              </div>
+            </div>
+            <div className="flex items-center space-x-4">
+              <div className="flex items-center space-x-2">
+                <Label htmlFor="simulation-toggle">Simulation Mode</Label>
+                <Button
+                  id="simulation-toggle"
+                  variant={simulationMode ? "default" : "outline"}
+                  size="sm"
+                  onClick={onToggleSimulation}
+                >
+                  {simulationMode ? "ON" : "OFF"}
+                </Button>
+              </div>
+              <Button variant="outline" onClick={onViewSwitch}>
+                Switch to Parent View
+              </Button>
+              <Button variant="outline" onClick={onBack}>
+                Back
+              </Button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {/* Overall Status */}
+        <Card className="mb-8">
+          <CardContent className="pt-6">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center space-x-4">
+                {getStatusIcon(overallStatus)}
+                <div>
+                  <h2 className="text-2xl font-bold text-gray-900">{getStatusMessage(overallStatus)?.title || 'Loading...'}</h2>
+                  <p className="text-gray-600">{getStatusMessage(overallStatus)?.description || 'Fetching health data...'}</p>
+                  {lastUpdated && (
+                    <p className="text-sm text-gray-500">
+                      Last updated: {new Date(lastUpdated).toLocaleString()}
+                    </p>
+                  )}
+                </div>
+              </div>
+              <div className="text-right">
+                <Badge variant={overallStatus === 'good' ? 'default' : overallStatus === 'warning' ? 'secondary' : 'destructive'}>
+                  {overallStatus.toUpperCase()}
+                </Badge>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+
+        <Tabs defaultValue="overview" className="space-y-6">
+          <TabsList className="grid w-full grid-cols-5">
+            <TabsTrigger value="overview">Overview</TabsTrigger>
+            <TabsTrigger value="trends">Trends</TabsTrigger>
+            <TabsTrigger value="alerts">Alerts</TabsTrigger>
+            <TabsTrigger value="reminders">Reminders</TabsTrigger>
+            <TabsTrigger value="settings">Settings</TabsTrigger>
+          </TabsList>
+
+          <TabsContent value="overview" className="space-y-6">
+            {/* Key Metrics Cards */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {latestData && (
+                <>
+                  <Card>
+                    <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                      <CardTitle className="text-sm font-medium">Heart Rate</CardTitle>
+                      <Heart className="h-4 w-4 text-muted-foreground" />
+                    </CardHeader>
+                    <CardContent>
+                      <div className="flex items-center justify-between">
+                        <div className="text-2xl font-bold">
+                          {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+                        </div>
+                        <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+                      </div>
+                      <p className="text-xs text-muted-foreground">
+                        Normal range: 60-100 bpm
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card>
+                    <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                      <CardTitle className="text-sm font-medium">Blood Pressure</CardTitle>
+                      <Activity className="h-4 w-4 text-muted-foreground" />
+                    </CardHeader>
+                    <CardContent>
+                      <div className="flex items-center justify-between">
+                        <div className="text-2xl font-bold">
+                          {latestData?.systolicBP && latestData?.diastolicBP ? 
+                            `${latestData.systolicBP}/${latestData.diastolicBP}` : 
+                            'No data'
+                          }
+                        </div>
+                        <Badge variant={simulationMode ? "default" : "outline"} className="text-xs">
+                          {simulationMode ? 'Simulated' : 'No data'}
+                        </Badge>
+                      </div>
+                      <p className="text-xs text-muted-foreground">
+                        Target: &lt;120/80 mmHg
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card>
+                    <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                      <CardTitle className="text-sm font-medium">Sleep</CardTitle>
+                      <Moon className="h-4 w-4 text-muted-foreground" />
+                    </CardHeader>
+                    <CardContent>
+                      <div className="flex items-center justify-between">
+                        <div className="text-2xl font-bold">
+                          {latestData?.sleepHours ? `${latestData.sleepHours}h` : 'No data'}
+                        </div>
+                        <Badge variant={simulationMode ? "default" : "outline"} className="text-xs">
+                          {simulationMode ? 'Simulated' : 'No data'}
+                        </Badge>
+                      </div>
+                      <p className="text-xs text-muted-foreground">
+                        Target: 7-9 hours
+                      </p>
+                    </CardContent>
+                  </Card>
+
+                  <Card>
+                    <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+                      <CardTitle className="text-sm font-medium">Daily Steps</CardTitle>
+                      <Activity className="h-4 w-4 text-muted-foreground" />
+                    </CardHeader>
+                    <CardContent>
+                      <div className="flex items-center justify-between">
+                        <div className="text-2xl font-bold">
+                          {latestData?.steps ? latestData.steps.toLocaleString() : 'No data'}
+                        </div>
+                        <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+                      </div>
+                      <p className="text-xs text-muted-foreground">
+                        Target: 10,000 steps
+                      </p>
+                    </CardContent>
+                  </Card>
+                </>
+              )}
+            </div>
+
+            {/* Recent Activity */}
+            <Card>
+              <CardHeader>
+                <CardTitle>Recent Activity Pattern</CardTitle>
+                <CardDescription>
+                  Daily steps over the past 14 days
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <ResponsiveContainer width="100%" height={200}>
+                  <BarChart data={healthData.slice(-14)}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis 
+                      dataKey="date" 
+                      tickFormatter={(date) => {
+                        try {
+                          const [year, month, day] = date.split('-').map(Number);
+                          const d = new Date(year, month - 1, day);
+                          return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+                        } catch {
+                          return date;
+                        }
+                      }}
+                    />
+                    <YAxis />
+                    <Tooltip 
+                      labelFormatter={(date) => {
+                        try {
+                          const [year, month, day] = date.split('-').map(Number);
+                          const d = new Date(year, month - 1, day);
+                          return d.toLocaleDateString('en-US', { 
+                            weekday: 'long', 
+                            month: 'long', 
+                            day: 'numeric' 
+                          });
+                        } catch {
+                          return date;
+                        }
+                      }}
+                      formatter={(value, name) => [
+                        name === 'steps' ? `${value?.toLocaleString() || 0} steps` : value,
+                        'Daily Steps'
+                      ]}
+                    />
+                    <Bar dataKey="steps" fill="#3b82f6" />
+                  </BarChart>
+                </ResponsiveContainer>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          <TabsContent value="trends" className="space-y-6">
+            <Card>
+              <CardHeader>
+                <CardTitle>Health Trends</CardTitle>
+                <CardDescription>
+                  Track patterns over time to identify changes
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="mb-4">
+                  <Label>Select Metric:</Label>
+                  <div className="flex flex-wrap gap-2 mt-2">
+                    {[
+                      { key: 'heart_rate', label: 'Heart Rate' },
+                      { key: 'systolicBP', label: 'Blood Pressure (Systolic)' },
+                      { key: 'sleepHours', label: 'Sleep Hours' },
+                      { key: 'steps', label: 'Daily Steps' }
+                    ].map((metric) => (
+                      <Button
+                        key={metric.key}
+                        variant={selectedMetric === metric.key ? 'default' : 'outline'}
+                        size="sm"
+                        onClick={() => setSelectedMetric(metric.key)}
+                      >
+                        {metric.label}
+                      </Button>
+                    ))}
+                  </div>
+                </div>
+                <ResponsiveContainer width="100%" height={400}>
+                  <LineChart data={healthData}>
+                    <CartesianGrid strokeDasharray="3 3" />
+                    <XAxis 
+                      dataKey="date" 
+                      tickFormatter={(date) => {
+                        try {
+                          const [year, month, day] = date.split('-').map(Number);
+                          const d = new Date(year, month - 1, day);
+                          return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+                        } catch {
+                          return date;
+                        }
+                      }}
+                    />
+                    <YAxis />
+                    <Tooltip 
+                      labelFormatter={(date) => {
+                        try {
+                          const [year, month, day] = date.split('-').map(Number);
+                          const d = new Date(year, month - 1, day);
+                          return d.toLocaleDateString('en-US', { 
+                            weekday: 'long', 
+                            month: 'long', 
+                            day: 'numeric' 
+                          });
+                        } catch {
+                          return date;
+                        }
+                      }}
+                      formatter={(value, name) => {
+                        if (!value) return ['No data', name];
+                        switch (selectedMetric) {
+                          case 'heart_rate':
+                            return [`${value} bpm`, 'Heart Rate'];
+                          case 'systolicBP':
+                            return [`${value} mmHg`, 'Systolic BP'];
+                          case 'sleepHours':
+                            return [`${value} hours`, 'Sleep'];
+                          case 'steps':
+                            return [`${value?.toLocaleString()} steps`, 'Daily Steps'];
+                          default:
+                            return [value, name];
+                        }
+                      }}
+                    />
+                    <Line 
+                      type="monotone" 
+                      dataKey={selectedMetric} 
+                      stroke="#3b82f6" 
+                      strokeWidth={2}
+                      dot={{ r: 4 }}
+                      connectNulls={false}
+                    />
+                  </LineChart>
+                </ResponsiveContainer>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          <TabsContent value="alerts">
+            <AlertsPanel alerts={alerts} onRefresh={fetchData} />
+          </TabsContent>
+
+          <TabsContent value="reminders">
+            <CaregiverReminders user={user} />
+          </TabsContent>
+
+          <TabsContent value="settings">
+            <AlertSettings user={user} />
+          </TabsContent>
+        </Tabs>
+      </div>
+    </div>
+  )
+}
+
+export default CaregiverDashboard

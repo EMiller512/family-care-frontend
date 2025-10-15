@@ -1,0 +1,956 @@
+nohup: ignoring input
+
+> family-caregiver-monitor@0.0.0 dev
+> vite
+
+
+  VITE v6.3.5  ready in 507 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://169.254.0.21:5173/
+7:02:44 PM [vite] vite.config.js changed, restarting server...
+7:02:44 PM [vite] server restarted.
+7:07:31 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+7:07:39 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+7:13:19 PM [vite] (client) hmr update /src/components/AuthLogin.jsx, /src/App.css
+7:13:19 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx: Missing initializer in const declaration. (21:14)
+
+  19 |     // Demo credentials - in production this would validate against a backend
+  20 |     const DEMO_USERNAME = 'caregiverdemo'
+> 21 |     const DEMO
+     |               ^
+  22 |
+  23 |   return (
+  24 |     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 p-4">
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx:21:14
+  19 |      // Demo credentials - in production this would validate against a backend
+  20 |      const DEMO_USERNAME = 'caregiverdemo'
+  21 |      const DEMO
+     |                ^
+  22 |  
+  23 |    return (
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13267:16)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11603:12)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11603:12)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+7:13:19 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx: Missing initializer in const declaration. (21:14)
+
+  19 |     // Demo credentials - in production this would validate against a backend
+  20 |     const DEMO_USERNAME = 'caregiverdemo'
+> 21 |     const DEMO
+     |               ^
+  22 |
+  23 |   return (
+  24 |     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 p-4">
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx:21:14
+  19 |      // Demo credentials - in production this would validate against a backend
+  20 |      const DEMO_USERNAME = 'caregiverdemo'
+  21 |      const DEMO
+     |                ^
+  22 |  
+  23 |    return (
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13267:16)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11603:12)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11603:12)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+7:13:20 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx: Missing initializer in const declaration. (21:14)
+
+  19 |     // Demo credentials - in production this would validate against a backend
+  20 |     const DEMO_USERNAME = 'caregiverdemo'
+> 21 |     const DEMO
+     |               ^
+  22 |
+  23 |   return (
+  24 |     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100 p-4">
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx:21:14
+  19 |      // Demo credentials - in production this would validate against a backend
+  20 |      const DEMO_USERNAME = 'caregiverdemo'
+  21 |      const DEMO
+     |                ^
+  22 |  
+  23 |    return (
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13267:16)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11603:12)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11603:12)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+7:14:04 PM [vite] (client) hmr update /src/components/AuthLogin.jsx, /src/App.css
+7:14:04 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx: Unexpected token (68:0)
+
+  66 |                   required
+  67 |
+> 68 |
+     | ^
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx:68:0
+  66 |                    required
+  67 |  
+  68 |  
+     |  ^
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.jsxParseIdentifier (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4575:12)
+      at JSXParserMixin.jsxParseNamespacedName (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4582:23)
+      at JSXParserMixin.jsxParseAttribute (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4658:22)
+      at JSXParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4673:28)
+      at JSXParserMixin.jsxParseOpeningElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4668:17)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4692:33)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4755:17)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4765:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12334:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11591:28)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at JSXParserMixin.parseExpressionBase (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10698:23)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10694:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10694:17)
+      at JSXParserMixin.parseReturnStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13018:28)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12675:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+7:14:04 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx: Unexpected token (68:0)
+
+  66 |                   required
+  67 |
+> 68 |
+     | ^
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx:68:0
+  66 |                    required
+  67 |  
+  68 |  
+     |  ^
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.jsxParseIdentifier (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4575:12)
+      at JSXParserMixin.jsxParseNamespacedName (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4582:23)
+      at JSXParserMixin.jsxParseAttribute (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4658:22)
+      at JSXParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4673:28)
+      at JSXParserMixin.jsxParseOpeningElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4668:17)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4692:33)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4755:17)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4765:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12334:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11591:28)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at JSXParserMixin.parseExpressionBase (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10698:23)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10694:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10694:17)
+      at JSXParserMixin.parseReturnStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13018:28)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12675:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+7:14:04 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx: Unexpected token (68:0)
+
+  66 |                   required
+  67 |
+> 68 |
+     | ^
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/AuthLogin.jsx:68:0
+  66 |                    required
+  67 |  
+  68 |  
+     |  ^
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.jsxParseIdentifier (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4575:12)
+      at JSXParserMixin.jsxParseNamespacedName (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4582:23)
+      at JSXParserMixin.jsxParseAttribute (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4658:22)
+      at JSXParserMixin.jsxParseOpeningElementAfterName (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4673:28)
+      at JSXParserMixin.jsxParseOpeningElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4668:17)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4692:33)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElementAt (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4704:32)
+      at JSXParserMixin.jsxParseElement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4755:17)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4765:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12334:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11591:28)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11242:23)
+      at JSXParserMixin.parseExprAtom (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:4770:20)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10992:23)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at JSXParserMixin.parseExpressionBase (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10698:23)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10694:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10694:17)
+      at JSXParserMixin.parseReturnStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13018:28)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12675:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+7:14:12 PM [vite] (client) hmr update /src/components/AuthLogin.jsx, /src/App.css
+7:20:13 PM [vite] (client) hmr update /src/components/LoginScreen.jsx, /src/App.css
+7:20:23 PM [vite] (client) hmr update /src/components/LoginScreen.jsx, /src/App.css
+7:20:35 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+10:04:11 PM [vite] (client) hmr update /src/components/CaregiverReminders.jsx, /src/App.css
+10:04:19 PM [vite] (client) hmr update /src/components/CaregiverReminders.jsx, /src/App.css
+10:04:19 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx: Unexpected token, expected "," (154:36)
+
+  152 |
+  153 |     try {
+> 154 |       const response = await fetch(`${API_BASE_URL}/api/reminders', {
+      |                                     ^
+  155 |         method: 'POST',
+  156 |         headers: {
+  157 |           'Content-Type': 'application/json',
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx:154:36
+  152|  
+  153|      try {
+  154|        const response = await fetch(`${API_BASE_URL}/api/reminders', {
+     |                                      ^
+  155|          method: 'POST',
+  156|          headers: {
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.expect (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6914:12)
+      at JSXParserMixin.parseCallExpressionArguments (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11154:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11097:29)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseAwait (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12191:28)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10926:25)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseTryStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13081:23)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12681:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseAsyncArrowFromCallExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11175:10)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11105:27)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+10:04:19 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx: Unexpected token, expected "," (154:36)
+
+  152 |
+  153 |     try {
+> 154 |       const response = await fetch(`${API_BASE_URL}/api/reminders', {
+      |                                     ^
+  155 |         method: 'POST',
+  156 |         headers: {
+  157 |           'Content-Type': 'application/json',
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx:154:36
+  152|  
+  153|      try {
+  154|        const response = await fetch(`${API_BASE_URL}/api/reminders', {
+     |                                      ^
+  155|          method: 'POST',
+  156|          headers: {
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.expect (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6914:12)
+      at JSXParserMixin.parseCallExpressionArguments (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11154:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11097:29)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseAwait (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12191:28)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10926:25)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseTryStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13081:23)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12681:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseAsyncArrowFromCallExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11175:10)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11105:27)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+10:04:25 PM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+10:04:25 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx: Unexpected token, expected "," (282:49)
+
+  280 |                   <div className="flex items-center justify-between">
+  281 |                     <div className="text-2xl font-bold">
+> 282 |                       {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+      |                                                  ^
+  283 |                     </div>
+  284 |                     <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+  285 |                   </div>
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx:282:49
+  280|                    <div className="flex items-center justify-between">
+  281|                      <div className="text-2xl font-bold">
+  282|                        {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+     |                                                   ^
+  283|                      </div>
+  284|                      <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.expect (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6914:12)
+      at JSXParserMixin.parseCallExpressionArguments (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11154:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11097:29)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseAwait (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12191:28)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10926:25)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseTryStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13081:23)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12681:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseAsyncArrowFromCallExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11175:10)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11105:27)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+10:04:25 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx: Unexpected token, expected "," (282:49)
+
+  280 |                   <div className="flex items-center justify-between">
+  281 |                     <div className="text-2xl font-bold">
+> 282 |                       {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+      |                                                  ^
+  283 |                     </div>
+  284 |                     <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+  285 |                   </div>
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx:282:49
+  280|                    <div className="flex items-center justify-between">
+  281|                      <div className="text-2xl font-bold">
+  282|                        {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+     |                                                   ^
+  283|                      </div>
+  284|                      <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.expect (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6914:12)
+      at JSXParserMixin.parseCallExpressionArguments (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11154:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11097:29)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseAwait (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12191:28)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10926:25)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseTryStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13081:23)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12681:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseAsyncArrowFromCallExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11175:10)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11105:27)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+10:04:31 PM [vite] (client) hmr update /src/components/ParentReminders.jsx, /src/App.css
+10:04:59 PM [vite] (client) Pre-transform error: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx: Unexpected token, expected "," (282:49)
+
+  280 |                   <div className="flex items-center justify-between">
+  281 |                     <div className="text-2xl font-bold">
+> 282 |                       {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+      |                                                  ^
+  283 |                     </div>
+  284 |                     <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+  285 |                   </div>
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx:282:49
+  280|                    <div className="flex items-center justify-between">
+  281|                      <div className="text-2xl font-bold">
+  282|                        {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+     |                                                   ^
+  283|                      </div>
+  284|                      <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+10:04:59 PM [vite] (client) Pre-transform error: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx: Unexpected token, expected "," (154:36)
+
+  152 |
+  153 |     try {
+> 154 |       const response = await fetch(`${API_BASE_URL}/api/reminders', {
+      |                                     ^
+  155 |         method: 'POST',
+  156 |         headers: {
+  157 |           'Content-Type': 'application/json',
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx:154:36
+  152|  
+  153|      try {
+  154|        const response = await fetch(`${API_BASE_URL}/api/reminders', {
+     |                                      ^
+  155|          method: 'POST',
+  156|          headers: {
+10:05:00 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx: Unexpected token, expected "," (282:49)
+
+  280 |                   <div className="flex items-center justify-between">
+  281 |                     <div className="text-2xl font-bold">
+> 282 |                       {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+      |                                                  ^
+  283 |                     </div>
+  284 |                     <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+  285 |                   </div>
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/ParentInterface.jsx:282:49
+  280|                    <div className="flex items-center justify-between">
+  281|                      <div className="text-2xl font-bold">
+  282|                        {latestData?.heart_rate ? `${latestData.heart_rate} bpm` : 'No data'}
+     |                                                   ^
+  283|                      </div>
+  284|                      <Badge variant="secondary" className="text-xs">Apple Watch</Badge>
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.expect (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6914:12)
+      at JSXParserMixin.parseCallExpressionArguments (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11154:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11097:29)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseAwait (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12191:28)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10926:25)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseTryStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13081:23)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12681:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseAsyncArrowFromCallExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11175:10)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11105:27)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+10:05:41 PM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+10:05:42 PM [vite] Internal server error: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx: Unexpected token, expected "," (154:36)
+
+  152 |
+  153 |     try {
+> 154 |       const response = await fetch(`${API_BASE_URL}/api/reminders', {
+      |                                     ^
+  155 |         method: 'POST',
+  156 |         headers: {
+  157 |           'Content-Type': 'application/json',
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx:154:36
+  152|  
+  153|      try {
+  154|        const response = await fetch(`${API_BASE_URL}/api/reminders', {
+     |                                      ^
+  155|          method: 'POST',
+  156|          headers: {
+      at constructor (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:360:19)
+      at JSXParserMixin.raise (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6613:19)
+      at JSXParserMixin.unexpected (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6633:16)
+      at JSXParserMixin.expect (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:6914:12)
+      at JSXParserMixin.parseCallExpressionArguments (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11154:14)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11097:29)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseAwait (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12191:28)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10926:25)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:17)
+      at JSXParserMixin.parseVar (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13260:91)
+      at JSXParserMixin.parseVarStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13106:10)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12727:23)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseTryStatement (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13081:23)
+      at JSXParserMixin.parseStatementContent (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12681:21)
+      at JSXParserMixin.parseStatementLike (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12644:17)
+      at JSXParserMixin.parseStatementListItem (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12624:17)
+      at JSXParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13192:61)
+      at JSXParserMixin.parseBlockBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13185:10)
+      at JSXParserMixin.parseBlock (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:13173:10)
+      at JSXParserMixin.parseFunctionBody (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12018:24)
+      at JSXParserMixin.parseArrowExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11993:10)
+      at JSXParserMixin.parseAsyncArrowFromCallExpression (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11175:10)
+      at JSXParserMixin.parseCoverCallAndAsyncArrowHead (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11105:27)
+      at JSXParserMixin.parseSubscript (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11031:19)
+      at JSXParserMixin.parseSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:11005:19)
+      at JSXParserMixin.parseExprSubscripts (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10996:17)
+      at JSXParserMixin.parseUpdate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10977:21)
+      at JSXParserMixin.parseMaybeUnary (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10957:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10810:61)
+      at JSXParserMixin.parseExprOps (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10815:23)
+      at JSXParserMixin.parseMaybeConditional (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10792:23)
+      at JSXParserMixin.parseMaybeAssign (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10745:21)
+      at /home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:10714:39
+      at JSXParserMixin.allowInAnd (/home/ubuntu/family-caregiver-monitor/node_modules/.pnpm/@babel+parser@7.27.2/node_modules/@babel/parser/lib/index.js:12329:16)
+10:06:00 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/accordion.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/alert-dialog.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/alert.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/aspect-ratio.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/avatar.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/badge.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/breadcrumb.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/button.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ui/calendar.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ui/card.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/carousel.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/chart.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/checkbox.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/collapsible.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/command.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/context-menu.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/dialog.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/drawer.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/dropdown-menu.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/form.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/hover-card.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/input-otp.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/input.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ui/label.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/menubar.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/navigation-menu.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/pagination.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/popover.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/progress.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/radio-group.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/resizable.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/scroll-area.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/select.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/separator.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/sheet.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/sidebar.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/skeleton.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/slider.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/sonner.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/switch.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/table.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/ui/tabs.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ui/textarea.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/components/ui/toggle-group.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/toggle.jsx
+10:06:00 PM [vite] (client) page reload src/components/ui/tooltip.jsx
+10:06:00 PM [vite] (client) hmr update /src/components/LoginScreen.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ManualDataEntry.jsx, /src/App.css
+10:06:00 PM [vite] (client) Pre-transform error: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx: Unexpected token, expected "," (154:36)
+
+  152 |
+  153 |     try {
+> 154 |       const response = await fetch(`${API_BASE_URL}/api/reminders', {
+      |                                     ^
+  155 |         method: 'POST',
+  156 |         headers: {
+  157 |           'Content-Type': 'application/json',
+  Plugin: vite:react-babel
+  File: /home/ubuntu/family-caregiver-monitor/src/components/CaregiverReminders.jsx:154:36
+  152|  
+  153|      try {
+  154|        const response = await fetch(`${API_BASE_URL}/api/reminders', {
+     |                                      ^
+  155|          method: 'POST',
+  156|          headers: {
+10:06:00 PM [vite] (client) hmr update /src/components/AlertsPanel.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/AlertSettings.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/AppleWatchDemo.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/ParentReminders.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/CaregiverReminders.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/DailyRemindersOverview.jsx, /src/App.css
+10:06:00 PM [vite] (client) hmr update /src/components/AuthLogin.jsx, /src/App.css
+10:06:00 PM [vite] (client) page reload src/main.jsx
+10:16:50 PM [vite] (client) hmr update /src/components/CaregiverReminders.jsx, /src/App.css, /src/components/ParentReminders.jsx, /src/components/ParentInterface.jsx
+10:17:38 PM [vite] (client) hmr update /src/components/CaregiverReminders.jsx, /src/App.css
+10:17:38 PM [vite] (client) hmr update /src/components/DailyRemindersOverview.jsx, /src/App.css
+10:17:38 PM [vite] (client) hmr update /src/components/ParentReminders.jsx, /src/App.css
+10:17:49 PM [vite] (client) hmr update /src/components/DailyRemindersOverview.jsx, /src/App.css
+10:25:44 PM [vite] (client) hmr update /src/components/CaregiverReminders.jsx, /src/App.css, /src/components/ParentReminders.jsx, /src/components/ParentInterface.jsx, /src/components/DailyRemindersOverview.jsx
+10:30:07 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css, /src/components/ParentInterface.jsx, /src/components/AppleWatchDemo.jsx
+10:30:12 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css, /src/components/ParentInterface.jsx, /src/components/AppleWatchDemo.jsx
+10:39:31 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+10:39:35 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+10:39:42 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+10:39:48 PM [vite] (client) hmr update /src/App.jsx, /src/App.css
+10:40:10 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+10:40:16 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+10:40:30 PM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+10:40:40 PM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+10:58:08 PM [vite] (client) hmr update /src/components/AlertSettings.jsx, /src/App.css
+10:58:15 PM [vite] (client) hmr update /src/components/AlertSettings.jsx, /src/App.css
+10:58:22 PM [vite] (client) hmr update /src/components/AlertSettings.jsx, /src/App.css
+12:20:01 AM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+12:26:09 AM [vite] (client) hmr update /src/components/ManualDataEntry.jsx, /src/App.css
+12:31:34 AM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css, /src/components/ParentInterface.jsx, /src/components/AppleWatchDemo.jsx
+12:34:20 AM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css, /src/components/ParentInterface.jsx, /src/components/AppleWatchDemo.jsx
+12:36:43 AM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css, /src/components/ParentInterface.jsx, /src/components/AppleWatchDemo.jsx
+12:39:21 PM [vite] (client) hmr update /src/components/AppleWatchDemo.jsx, /src/App.css
+1:02:37 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+1:02:58 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+1:03:36 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+1:03:48 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+1:06:02 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css
+1:13:41 PM [vite] (client) hmr update /src/components/ParentInterface.jsx, /src/App.css
+2:32:55 PM [vite] (client) hmr update /src/components/CaregiverDashboard.jsx, /src/App.css, /src/components/ParentInterface.jsx, /src/components/AppleWatchDemo.jsx
