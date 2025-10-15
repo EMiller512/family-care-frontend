@@ -326,8 +326,8 @@ const ParentInterface = ({ user, onBack, onViewSwitch, simulationMode }) => {
                 <CardContent>
                   <div className="flex items-center justify-between">
                     <div className="text-2xl font-bold">
-                      {latestData?.systolicBP && latestData?.diastolicBP ? 
-                        `${latestData.systolicBP}/${latestData.diastolicBP}` : 
+                      {latestData?.blood_pressure_systolic && latestData?.blood_pressure_diastolic ? 
+                        `${latestData.blood_pressure_systolic}/${latestData.blood_pressure_diastolic}` : 
                         'Not measured'
                       }
                     </div>
