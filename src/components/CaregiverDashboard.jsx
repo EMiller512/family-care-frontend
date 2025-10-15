@@ -194,15 +194,9 @@ const CaregiverDashboard = ({ user, onBack, onViewSwitch, simulationMode, onTogg
                       Last updated: {new Date(lastUpdated).toLocaleString()}
                     </p>
                   )}
-                </div>
               </div>
-              <Badge 
-                variant={overallStatus === 'urgent' ? 'destructive' : overallStatus === 'warning' ? 'warning' : 'success'}
-                className="text-lg px-4 py-2"
-              >
-                {overallStatus.toUpperCase()}
-              </Badge>
             </div>
+          </div>
           </CardContent>
         </Card>
 

@@ -107,9 +107,9 @@ const CaregiverReminders = ({ user }) => {
       return
     }
 
-    // Check limit of 3 daily reminders
-    if (dailyReminders.length >= 3) {
-      alert('You can only have up to 3 daily reminders. Please delete one before adding a new one.')
+    // Check limit of 5 daily reminders
+    if (dailyReminders.length >= 5) {
+      alert('You can only have up to 5 daily reminders. Please delete one before adding a new one.')
       return
     }
 
@@ -304,18 +304,18 @@ const CaregiverReminders = ({ user }) => {
                   <CardTitle className="flex items-center space-x-2">
                     <Repeat className="h-5 w-5 text-blue-600" />
                     <span>Daily Reminders</span>
-                    <Badge variant="secondary">{dailyReminders.length}/3</Badge>
+                    <Badge variant="secondary">{dailyReminders.length}/5</Badge>
                   </CardTitle>
                   <CardDescription>
-                    Recurring reminders that reset each day (maximum 3)
+                    Recurring reminders that reset each day (maximum 5)
                   </CardDescription>
                 </div>
                 <Dialog open={isDailyDialogOpen} onOpenChange={setIsDailyDialogOpen}>
                   <DialogTrigger asChild>
-                    <Button 
-                      className="flex items-center space-x-2"
-                      disabled={dailyReminders.length >= 3}
-                    >
+                  <Button 
+                    className="flex items-center space-x-2"
+                    disabled={dailyReminders.length >= 5}
+                  >
                       <Plus className="h-4 w-4" />
                       <span>Add Daily Reminder</span>
                     </Button>
@@ -324,7 +324,7 @@ const CaregiverReminders = ({ user }) => {
                     <DialogHeader>
                       <DialogTitle>Create Daily Reminder</DialogTitle>
                       <DialogDescription>
-                        Add a reminder that will appear every day until completed. You can have up to 3 daily reminders.
+                        Add a reminder that will appear every day until completed. You can have up to 5 daily reminders.
                       </DialogDescription>
                     </DialogHeader>
                     <div className="grid gap-4 py-4">

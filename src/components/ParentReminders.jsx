@@ -5,6 +5,7 @@ import { Button } from './ui/button'
 import { Checkbox } from './ui/checkbox'
 import { Badge } from './ui/badge'
 import { CheckCircle, Clock, AlertTriangle } from 'lucide-react'
+import AddReminderDialog from './AddReminderDialog'
 
 const ParentReminders = ({ user }) => {
   const [reminders, setReminders] = useState([])
@@ -90,9 +91,12 @@ const ParentReminders = ({ user }) => {
           <h2 className="text-2xl font-bold text-gray-900">My Reminders</h2>
           <p className="text-gray-600">Keep track of important tasks and activities</p>
         </div>
-        <div className="flex items-center space-x-2">
-          <CheckCircle className="h-5 w-5 text-green-500" />
-          <span className="text-sm text-gray-600">{reminders.length} active reminders</span>
+        <div className="flex items-center space-x-4">
+          <div className="flex items-center space-x-2">
+            <CheckCircle className="h-5 w-5 text-green-500" />
+            <span className="text-sm text-gray-600">{reminders.length} active reminders</span>
+          </div>
+          <AddReminderDialog user={user} onReminderAdded={fetchReminders} />
         </div>
       </div>
 
