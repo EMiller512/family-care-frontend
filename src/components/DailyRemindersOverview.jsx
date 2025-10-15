@@ -18,8 +18,8 @@ const DailyRemindersOverview = ({ user }) => {
       const response = await fetch(`${API_BASE_URL}/api/reminders?user_id=${user.user_id}&status=active`)
       if (response.ok) {
         const data = await response.json()
-        // Show only the first 3 reminders in overview
-        setReminders((data.reminders || []).slice(0, 3))
+        // Show only the first 5 reminders in overview
+        setReminders((data.reminders || []).slice(0, 5))
       }
     } catch (error) {
       console.error('Error fetching reminders:', error)
