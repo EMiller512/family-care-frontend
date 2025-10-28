@@ -3,17 +3,22 @@
 
 import API_BASE_URL from '../config/api';
 
-// Generate 14 days of dates ending with today (hardcoded to Oct 14, 2025 for demo stability)
+// Generate 14 days of dates ending with today
 const generateDateRange = () => {
   const dates = [];
   
-  // Fixed end date: October 14, 2025 (ensures consistent display regardless of user timezone)
-  const endDate = new Date('2025-10-14T23:59:59Z');
+  // Use actual current date
+  const endDate = new Date();
+  endDate.setHours(23, 59, 59, 999); // Set to end of day
   
   for (let i = 13; i >= 0; i--) {
     const date = new Date(endDate);
-    date.setUTCDate(endDate.getUTCDate() - i);
-    dates.push(date.toISOString().split('T')[0]); // Format: YYYY-MM-DD
+    date.setDate(endDate.getDate() - i);
+    // Format as YYYY-MM-DD in local timezone
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+    dates.push(`${year}-${month}-${day}`);
   }
   
   return dates;
